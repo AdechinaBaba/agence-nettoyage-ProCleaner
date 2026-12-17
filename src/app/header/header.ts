@@ -28,8 +28,14 @@ import { Component, signal } from '@angular/core';
           </a>
 
           <button type="button" (click)="ouvert.set(!ouvert())" [attr.aria-expanded]="ouvert()"
-            aria-controls="menu-mobile" class="rounded-full border border-white/30 px-4 py-2 text-sm text-white lg:hidden">
-            {{ ouvert() ? 'Fermer' : 'Menu' }}
+            aria-controls="menu-mobile" [attr.aria-label]="ouvert() ? 'Fermer le menu' : 'Ouvrir le menu'"
+            class="relative h-11 w-11 shrink-0 rounded-full bg-white/10 lg:hidden">
+            <span class="absolute left-3 h-0.5 w-5 rounded-full bg-white transition-all duration-300"
+              [class]="ouvert() ? 'top-[21px] rotate-45' : 'top-[15px]'"></span>
+            <span class="absolute left-3 top-[21px] h-0.5 w-5 rounded-full bg-citron transition-opacity duration-300"
+              [class.opacity-0]="ouvert()"></span>
+            <span class="absolute left-3 h-0.5 w-5 rounded-full bg-white transition-all duration-300"
+              [class]="ouvert() ? 'top-[21px] -rotate-45' : 'top-[27px]'"></span>
           </button>
         </div>
 
