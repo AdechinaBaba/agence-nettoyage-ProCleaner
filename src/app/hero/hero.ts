@@ -20,7 +20,7 @@ import { Component } from '@angular/core';
         </h1>
 
         <p class="mt-6 max-w-2xl text-base leading-relaxed text-white/85 md:text-xl">
-          Profitez d’un nettoyage haut de gamme, pensé pour vos besoins, et retrouvez un environnement propre, sain et impeccable.
+          Un nettoyage haut de gamme pour des espaces sains et impeccables.
         </p>
 
         <div class="mt-8 flex flex-col items-start gap-3 sm:flex-row sm:items-center">
