@@ -1,0 +1,41 @@
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-hero',
+  template: `
+    <section id="accueil"
+      class="relative flex min-h-[calc(100svh-1.5rem)] items-center overflow-hidden rounded-[2rem] bg-marine md:rounded-[3rem]">
+      <img src="images/hero.jpg" alt="" fetchpriority="high"
+        class="absolute inset-0 h-full w-full object-cover" />
+      <div class="absolute inset-0 bg-linear-to-r from-marine/95 via-marine/75 to-marine/20"></div>
+
+      <div class="relative mx-auto w-full max-w-7xl px-6 pb-16 pt-32 md:px-16">
+        <p class="flex items-center gap-4 text-xs font-semibold uppercase tracking-[0.25em] text-citron md:text-sm">
+          <span class="hidden h-px w-10 bg-citron sm:block"></span>
+          Solutions de service pour vos propriétés
+        </p>
+
+        <h1 class="mt-6 max-w-4xl font-titre text-5xl font-bold leading-[1.05] text-white md:text-7xl lg:text-8xl">
+          Des espaces propres qui vous <span class="text-citron">valorisent</span>
+        </h1>
+
+        <p class="mt-7 max-w-2xl text-lg leading-relaxed text-white/85 md:text-xl">
+          Bénéficiez de services de nettoyage haut de gamme, adaptés à vos besoins,
+          pour des résultats impeccables et un environnement plus sain.
+        </p>
+
+        <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+          <a href="#devis"
+            class="rounded-full bg-citron px-9 py-5 text-center font-bold text-marine transition hover:bg-white">
+            Demander un devis →
+          </a>
+          <a href="#services"
+            class="rounded-full border border-white/30 bg-white/10 px-9 py-5 text-center font-bold text-white backdrop-blur transition hover:bg-white/20">
+            Découvrir nos services
+          </a>
+        </div>
+      </div>
+    </section>
+  `,
+})
+export class Hero {}

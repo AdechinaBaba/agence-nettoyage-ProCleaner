@@ -1,12 +1,10 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { Header } from './header/header';
+import { Hero } from './hero/hero';
 
 @Component({
-  imports: [RouterOutlet],
   selector: 'app-root',
-  styleUrl: './app.css',
+  imports: [Header, Hero],
   templateUrl: './app.html',
 })
-export class App {
-  protected readonly title = signal('agence-nettoyage-ProCleaner');
-}
+export class App {}

@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 @theme {
-  --color-petrole: #0b3a4a;
-  --color-eau: #1f9e96;
-  --color-givre: #f4f9f9;
-  --color-encre: #102027;
-  --color-citron: #d9f26b;
+  --color-marine: #0f2a43;
+  --color-citron: #a4d233;
+  --color-azur: #2e7fc1;
+  --color-givre: #f5f8fb;
+  --color-encre: #15202b;
 
   --font-titre: "Bricolage Grotesque", sans-serif;
   --font-texte: "Figtree", sans-serif;
