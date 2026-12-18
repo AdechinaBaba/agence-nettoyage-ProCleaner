@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { LIEN_APPEL, lienWhatsapp } from '../contact-info';
 
 @Component({
   selector: 'app-process',
@@ -134,12 +135,8 @@ import { Component } from '@angular/core';
   `,
 })
 export class Process {
-  // Indicatif pays (229) + numéro à 10 chiffres : à modifier ici si besoin
-  private numero = '2290166834240';
-  private message =
-    'Bonjour, je souhaite un devis.\n- Type de nettoyage : \n- Localisation : \n- Date souhaitée : ';
-  lienWhatsapp = `https://wa.me/${this.numero}?text=${encodeURIComponent(this.message)}`;
-  lienAppel = `tel:+${this.numero}`;
+  lienWhatsapp = lienWhatsapp();
+  lienAppel = LIEN_APPEL;
 
   chemins = [
     { d: 'M500 0 C500 80 159 60 159 140' },
