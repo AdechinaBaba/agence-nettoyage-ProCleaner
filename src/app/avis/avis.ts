@@ -75,7 +75,7 @@ export class Avis {
   copies = [0, 1, 2, 3];
 
   // Place tes captures dans public/images/avis/ (modifie les noms ou l'extension ici si besoin)
-  private captures = [1, 2, 3, 4, 5].map((n) => `images/avis/avis-${n}.png`);
+  private captures = [1, 2, 3, 4, 5].map((n) => `images/avis/avis-${n}.jpg`);
 
   rangees = [
     // Rangée 1 : de la droite vers la gauche
