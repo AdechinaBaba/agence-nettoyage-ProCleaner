@@ -12,4 +12,4 @@ export function lienWhatsapp(message: string = MESSAGE_DEVIS): string {
 export const LIEN_APPEL = `tel:+${NUMERO_INTERNATIONAL}`;
 
 // Lien vers la fiche Google Maps de l'agence (laisse vide pour masquer le bouton « Voir tous les avis »)
-export const LIEN_GOOGLE_MAPS = '';
+export const LIEN_GOOGLE_MAPS = 'https://maps.app.goo.gl/thrxps4HRKE6BESd9';

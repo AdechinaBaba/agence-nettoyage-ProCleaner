@@ -21,15 +21,15 @@ import { LIEN_GOOGLE_MAPS } from '../contact-info';
         </p>
       </div>
 
-      <div class="relative mt-14 space-y-4 md:space-y-6">
+      <div class="relative mx-auto mt-14 max-w-6xl space-y-4 md:space-y-6">
         @for (rangee of rangees; track rangee.duree) {
           <div class="rangee overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
             <div class="piste flex w-max" [class.piste-inverse]="rangee.inverse" [style.animation-duration]="rangee.duree">
               @for (copie of copies; track copie) {
-                <div class="flex shrink-0 gap-4 pr-4 md:gap-6 md:pr-6" [attr.aria-hidden]="copie > 0 ? 'true' : null">
+                <div class="flex shrink-0 items-center gap-4 pr-4 md:gap-6 md:pr-6" [attr.aria-hidden]="copie > 0 ? 'true' : null">
                   @for (src of rangee.images; track src) {
                     <img [src]="src" [alt]="copie === 0 ? 'Avis client Google Maps' : ''" loading="lazy" draggable="false"
-                      class="h-36 min-w-56 select-none rounded-2xl bg-white object-contain shadow-xl ring-1 ring-white/10 sm:h-44 md:h-56" />
+                      class="h-auto w-64 select-none rounded-2xl bg-white shadow-xl ring-1 ring-white/10 sm:w-72 md:w-80" />
                   }
                 </div>
               }
@@ -73,7 +73,7 @@ export class Avis {
   copies = [0, 1, 2, 3];
 
   // Place tes captures dans public/images/avis/ (modifie les noms ou l'extension ici si besoin)
-  private captures = [1, 2, 3, 4, 5].map((n) => `images/avis/avis-${n}.png`);
+  private captures = [1, 2, 3, 4, 5].map((n) => `images/avis/avis-${n}.jpg`);
 
   rangees = [
     // Rangée 1 : de la droite vers la gauche
