@@ -1,14 +1,16 @@
-import { Component, signal } from '@angular/core';
+import { Component, HostListener, signal } from '@angular/core';
 
 @Component({
   selector: 'app-header',
   template: `
-    <header class="absolute inset-x-0 top-0 z-20 px-4 pt-3 md:px-12">
+    <header class="fixed inset-x-0 top-0 z-50 px-6 transition-all duration-300 md:px-20"
+      [class]="scrolle() ? 'pt-3' : 'pt-6'">
       <nav aria-label="Navigation principale"
-        class="mx-auto max-w-7xl rounded-[2.25rem] border border-white/15 bg-marine/80 px-5 py-3 backdrop-blur-md">
+        class="mx-auto max-w-7xl rounded-[2.25rem] border border-white/15 px-5 py-3 backdrop-blur-md transition-colors duration-300"
+        [class]="scrolle() ? 'bg-marine/95 shadow-2xl shadow-black/20' : 'bg-marine/80'">
         <div class="flex items-center justify-between gap-4">
-          <a href="#accueil" class="font-titre text-lg font-bold leading-tight text-white">
-            Pro Cleaner <span class="text-citron">Service</span>
+          <a href="#accueil" aria-label="Pro Cleaner Service, retour à l’accueil" class="shrink-0">
+            <img src="images/logo.png" alt="Pro Cleaner Service" class="h-9 w-auto md:h-10" />
           </a>
 
           <ul class="hidden items-center gap-7 lg:flex">
@@ -56,6 +58,12 @@ import { Component, signal } from '@angular/core';
 })
 export class Header {
   ouvert = signal(false);
+  scrolle = signal(false);
+
+  @HostListener('window:scroll')
+  surDefilement() {
+    this.scrolle.set(window.scrollY > 40);
+  }
 
   liens = [
     { id: 'accueil', nom: 'Accueil' },

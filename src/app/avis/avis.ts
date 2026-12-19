@@ -59,7 +59,9 @@ import { LIEN_GOOGLE_MAPS } from '../contact-info';
     }
     .piste { animation: defiler 45s linear infinite; }
     .piste-inverse { animation-direction: reverse; }
-    .rangee:hover .piste { animation-play-state: paused; }
+    @media (hover: hover) and (pointer: fine) {
+      .rangee:hover .piste { animation-play-state: paused; }
+    }
     @media (prefers-reduced-motion: reduce) {
       .piste { animation: none; }
       .rangee { overflow-x: auto; }
@@ -73,7 +75,7 @@ export class Avis {
   copies = [0, 1, 2, 3];
 
   // Place tes captures dans public/images/avis/ (modifie les noms ou l'extension ici si besoin)
-  private captures = [1, 2, 3, 4, 5].map((n) => `images/avis/avis-${n}.jpg`);
+  private captures = [1, 2, 3, 4, 5].map((n) => `images/avis/avis-${n}.png`);
 
   rangees = [
     // Rangée 1 : de la droite vers la gauche
