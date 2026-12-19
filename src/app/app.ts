@@ -6,10 +6,11 @@ import { Apropos } from './apropos/apropos';
 import { Process } from './process/process';
 import { Faq } from './faq/faq';
 import { Avis } from './avis/avis';
+import { Contact } from './contact/contact';
 
 @Component({
   selector: 'app-root',
-  imports: [Header, Hero, Services, Apropos, Process, Faq, Avis],
+  imports: [Header, Hero, Services, Apropos, Process, Faq, Avis, Contact],
   templateUrl: './app.html',
 })
 export class App {}
