@@ -69,8 +69,8 @@ export class Header {
     { id: 'accueil', nom: 'Accueil' },
     { id: 'services', nom: 'Services' },
     { id: 'apropos', nom: 'À propos' },
-    { id: 'realisations', nom: 'Réalisations' },
     { id: 'avis', nom: 'Avis' },
+    { id: 'faq', nom: 'FAQ' },
     { id: 'contact', nom: 'Contact' },
   ];
 }

@@ -7,10 +7,11 @@ import { Process } from './process/process';
 import { Faq } from './faq/faq';
 import { Avis } from './avis/avis';
 import { Contact } from './contact/contact';
+import { Footer } from './footer/footer';
 
 @Component({
   selector: 'app-root',
-  imports: [Header, Hero, Services, Apropos, Process, Faq, Avis, Contact],
+  imports: [Header, Hero, Services, Apropos, Process, Faq, Avis, Contact, Footer],
   templateUrl: './app.html',
 })
 export class App {}
